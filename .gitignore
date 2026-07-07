@@ -1,0 +1,22 @@
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Virtual Environment (if any)
+venv/
+.venv/
+env/
+
+# Deep Learning / Model Weights (Exceeds GitHub's 100MB file limit)
+*.safetensors
+*.bin
+*.h5
+*.pt
+*.pth
+results/
+
+# Large Datasets (Optional, but recommended to exclude)
+samsum-*.csv
